@@ -1,0 +1,29 @@
+# === PYTHON / FASTAPI ===
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# Env files (important)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+
+# SQLite DB files
+*.db
+*.db-journal
+
+# === NODE / VITE / REACT ===
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# === EDITOR / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
